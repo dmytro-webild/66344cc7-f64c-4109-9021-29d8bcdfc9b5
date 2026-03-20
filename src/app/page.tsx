@@ -20,7 +20,7 @@ export default function LandingPage() {
       borderRadius="soft"
       contentWidth="compact"
       sizing="largeSmallSizeLargeTitles"
-      background="aurora"
+      background="circleGradient"
       cardStyle="glass-elevated"
       primaryButtonStyle="radial-glow"
       secondaryButtonStyle="glass"
