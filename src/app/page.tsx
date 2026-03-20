@@ -51,7 +51,7 @@ export default function LandingPage() {
             { text: "Explore Resources", href: "#about" }
           ]}
           buttonAnimation="slide-up"
-          background={{ variant: "aurora" }}
+          background={{ variant: "plain" }}
           testimonials={[
             {
               name: "Sarah Chen",              handle: "@sarahchen",              testimonial: "Finally understand what phishing really means. This platform made security simple and practical.",              rating: 5,
